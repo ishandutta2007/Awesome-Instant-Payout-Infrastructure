@@ -48,61 +48,61 @@ The global **Instant Payout & Real-Time Payments Infrastructure** market is esti
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
+- **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** [![GitHub_Stars](https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white)](https://github.com/juspay/hyperswitch/stargazers)  
   Apache-2.0 open-source Rust payment switch and orchestration router by Juspay connecting platforms to 50+ global payment and payout processors with intelligent failover routing, reconciliation, and PCI-compliant vaulting.
 
-- **[Apache Kafka (`apache/kafka`)](https://github.com/apache/kafka)** [![GitHub stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
+- **[Apache Kafka (`apache/kafka`)](https://github.com/apache/kafka)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
   Apache-2.0 distributed event streaming platform for durable, ordered event pipelines decoupling high-volume payout webhook events from downstream ledger settlement workers.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   MIT-licensed durable execution engine orchestrating multi-step payout sagas (ledger debit -> compliance check -> bank rail dispatch -> webhook retry -> compensating refund on failure).
 
-- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   Apache-2.0 distributed financial accounting database written in Zig engineered for mission-critical, high-throughput double-entry ledger clearing (1M+ TPS) with strict serializability and zero balance drift.
 
-- **[BTCPay Server (`btcpayserver/btcpayserver`)](https://github.com/btcpayserver/btcpayserver)** [![GitHub stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
+- **[BTCPay Server (`btcpayserver/btcpayserver`)](https://github.com/btcpayserver/btcpayserver)** [![GitHub_Stars](https://img.shields.io/github/stars/btcpayserver/btcpayserver?style=social&color=white)](https://github.com/btcpayserver/btcpayserver/stargazers)  
   MIT-licensed self-hosted payment processor featuring automated Pull Payments and Lightning Network instant global disbursements with zero intermediary fees.
 
-- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill (`killbill/killbill`)](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Apache-2.0 open-source subscription billing, invoicing, and payment orchestration platform supporting multi-gateway payout plugins, automated retries, and double-entry ledgers.
 
-- **[Stripe Node (`stripe/stripe-node`)](https://github.com/stripe/stripe-node)** [![GitHub stars](https://img.shields.io/github/stars/stripe/stripe-node?style=social&color=white)](https://github.com/stripe/stripe-node/stargazers)  
+- **[Stripe Node (`stripe/stripe-node`)](https://github.com/stripe/stripe-node)** [![GitHub_Stars](https://img.shields.io/github/stars/stripe/stripe-node?style=social&color=white)](https://github.com/stripe/stripe-node/stargazers)  
   MIT-licensed official Node.js SDK for Stripe Connect and Instant Payouts APIs, enabling programmatic onboarding, transfers, and real-time card/bank disbursements.
 
-- **[Stellar Core & Horizon (`stellar/stellar-core`)](https://github.com/stellar/stellar-core)** [![GitHub stars](https://img.shields.io/github/stars/stellar/stellar-core?style=social&color=white)](https://github.com/stellar/stellar-core/stargazers)  
+- **[Stellar Core & Horizon (`stellar/stellar-core`)](https://github.com/stellar/stellar-core)** [![GitHub_Stars](https://img.shields.io/github/stars/stellar/stellar-core?style=social&color=white)](https://github.com/stellar/stellar-core/stargazers)  
   Apache-2.0 open-source decentralized financial settlement network and Anchor APIs (`SEP-24` / `SEP-31`) enabling 5-second cross-border stablecoin-to-local-bank instant payouts.
 
-- **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** [![GitHub stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
+- **[Apache Fineract (`apache/fineract`)](https://github.com/apache/fineract)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/fineract?style=social&color=white)](https://github.com/apache/fineract/stargazers)  
   Apache-2.0 mature open-source core banking and digital wallet platform providing multi-currency accounts, automated disbursement schedules, loan/advance payouts, and double-entry accounting.
 
-- **[Pay (`pay-rails/pay`)](https://github.com/pay-rails/pay)** [![GitHub stars](https://img.shields.io/github/stars/pay-rails/pay?style=social&color=white)](https://github.com/pay-rails/pay/stargazers)  
+- **[Pay (`pay-rails/pay`)](https://github.com/pay-rails/pay)** [![GitHub_Stars](https://img.shields.io/github/stars/pay-rails/pay?style=social&color=white)](https://github.com/pay-rails/pay/stargazers)  
   MIT-licensed Ruby on Rails payments engine supporting multi-processor integrations, webhooks, and marketplace payout workflows.
 
-- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com/gorules/zen)** [![GitHub stars](https://img.shields.io/github/stars/gorules/zen?style=social&color=white)](https://github.com/gorules/zen/stargazers)  
+- **[GoRules ZEN Engine (`gorules/zen`)](https://github.com/gorules/zen)** [![GitHub_Stars](https://img.shields.io/github/stars/gorules/zen?style=social&color=white)](https://github.com/gorules/zen/stargazers)  
   MIT-licensed ultra-fast Rust/Node/Python decision engine used to route instant payouts dynamically across UPI/IMPS, RTP, Visa Direct, or ACH based on corridor, amount, and velocity limits.
 
-- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Apache-2.0 programmable double-entry financial ledger featuring the Numscript domain-specific language to model complex marketplace fee splits, escrow releases, and instant payout waterfalls.
 
-- **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+- **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
   Apache-2.0 open-source developer-first financial ledger in Go providing multi-currency wallets, escrow holds, automated payout reconciliation, and webhook notifications for fintechs and marketplaces.
 
-- **[Moov Open-Source Financial Protocols (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
+- **[Moov Open-Source Financial Protocols (`moov-io/ach`)](https://github.com/moov-io/ach)** [![GitHub_Stars](https://img.shields.io/github/stars/moov-io/ach?style=social&color=white)](https://github.com/moov-io/ach/stargazers)  
   Apache-2.0 Go library and microservice implementing NACHA ACH, Same-Day ACH, and real-time payment file generation and validation.
 
-- **[Mifos X (`openMF/web-app`)](https://github.com/openMF/web-app)** [![GitHub stars](https://img.shields.io/github/stars/openMF/web-app?style=social&color=white)](https://github.com/openMF/web-app/stargazers)  
+- **[Mifos X (`openMF/web-app`)](https://github.com/openMF/web-app)** [![GitHub_Stars](https://img.shields.io/github/stars/openMF/web-app?style=social&color=white)](https://github.com/openMF/web-app/stargazers)  
   MPL-2.0 open-source digital financial services and mobile-money disbursement portal built on Apache Fineract for microfinance, agent networks, and instant wallet payouts.
 
-- **[Rafiki / Interledger (`interledger/rafiki`)](https://github.com/interledger/rafiki)** [![GitHub stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers)  
+- **[Rafiki / Interledger (`interledger/rafiki`)](https://github.com/interledger/rafiki)** [![GitHub_Stars](https://img.shields.io/github/stars/interledger/rafiki?style=social&color=white)](https://github.com/interledger/rafiki/stargazers)  
   Apache-2.0 open-source Interledger Protocol (ILP) and Open Payments server enabling instant, interoperable cross-currency streaming micropayments and wallet-to-wallet payouts.
 
-- **[Mojaloop (`mojaloop/mojaloop`)](https://github.com/mojaloop/mojaloop)** [![GitHub stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
+- **[Mojaloop (`mojaloop/mojaloop`)](https://github.com/mojaloop/mojaloop)** [![GitHub_Stars](https://img.shields.io/github/stars/mojaloop/mojaloop?style=social&color=white)](https://github.com/mojaloop/mojaloop/stargazers)  
   Apache-2.0 Linux Foundation open-source real-time payment switch blueprint connecting digital wallets, banks, and merchants for instant, low-cost national and cross-border disbursements.
 
-- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   AGPL-3.0 open-source rules engine for programmatic tax withholding calculations (such as contractor TDS or backup withholding) prior to net payout disbursement.
 
-- **[OpenSanctions & Yente (`opensanctions/yente`)](https://github.com/opensanctions/yente)** [![GitHub stars](https://img.shields.io/github/stars/opensanctions/yente?style=social&color=white)](https://github.com/opensanctions/yente/stargazers)  
+- **[OpenSanctions & Yente (`opensanctions/yente`)](https://github.com/opensanctions/yente)** [![GitHub_Stars](https://img.shields.io/github/stars/opensanctions/yente?style=social&color=white)](https://github.com/opensanctions/yente/stargazers)  
   MIT-licensed self-hosted AML/KYC sanctions and PEP screening API used before executing instant payouts to block sanctioned beneficiaries in real time.
 
 ## ⭐ Star History
